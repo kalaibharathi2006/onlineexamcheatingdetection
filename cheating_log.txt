@@ -1,0 +1,411 @@
+
+==================================================
+Session: 2026-03-13 15:51:06.532851
+==================================================
+20260313_155128 | Head Turned Right, Head Looking Up
+20260313_155131 | Multiple Persons Detected, Head Turned Right
+20260313_155134 | Multiple Persons Detected
+20260313_155137 | Multiple Persons Detected, Eyes Looking Right
+20260313_155140 | Multiple Persons Detected
+20260313_155143 | Multiple Persons Detected
+20260313_155146 | Multiple Persons Detected
+20260313_155149 | Multiple Persons Detected
+20260313_155153 | Multiple Persons Detected
+Session ended: 2026-03-13 15:51:53.728533
+
+==================================================
+Session: 2026-03-13 15:52:18.169851
+==================================================
+Session ended: 2026-03-13 15:56:19.499833
+
+==================================================
+Session: 2026-03-13 15:57:11.918839
+==================================================
+20260313_155725 | Eyes Looking Right
+20260313_155728 | Multiple Persons Detected, Eyes Looking Right, Talking Detected
+20260313_155731 | Multiple Persons Detected, Head Turned Right
+20260313_155734 | Multiple Persons Detected
+20260313_155737 | Multiple Persons Detected, Talking Detected
+20260313_155740 | Mobile Phone Detected, Multiple Persons Detected, Talking Detected
+20260313_155744 | Multiple Persons Detected, Head Turned Right
+20260313_155747 | Multiple Persons Detected, Talking Detected
+20260313_155750 | Multiple Persons Detected
+20260313_155753 | Multiple Persons Detected, Eyes Looking Right, Talking Detected
+20260313_155756 | Multiple Persons Detected, Talking Detected
+20260313_155759 | Multiple Persons Detected
+20260313_155802 | Multiple Persons Detected
+Session ended: 2026-03-13 15:58:04.190391
+
+==================================================
+Session: 2026-03-13 16:01:19.106921
+==================================================
+20260313_160133 | Head Looking Down
+20260313_160136 | Head Looking Down
+20260313_160139 | Eyes Looking Up
+20260313_160146 | Eyes Looking Right
+20260313_160149 | Eyes Looking Right
+Session ended: 2026-03-13 16:01:50.861430
+
+==================================================
+Session: 2026-03-13 16:04:35.699464
+==================================================
+20260313_160448 | Face Out of Frame
+20260313_160451 | Multiple Persons Detected, Face Out of Frame
+20260313_160454 | Multiple Persons Detected, Eyes Looking Left
+20260313_160457 | Multiple Persons Detected
+20260313_160500 | Multiple Persons Detected, Head Turned Right
+20260313_160503 | Multiple Persons Detected, Face Out of Frame
+20260313_160506 | Multiple Persons Detected, Face Out of Frame
+20260313_160509 | Multiple Persons Detected, Head Turned Left, Head Looking Up
+20260313_160512 | Multiple Persons Detected, Face Out of Frame
+20260313_160515 | Multiple Persons Detected, Face Out of Frame
+20260313_160518 | Mobile Phone Detected, Multiple Persons Detected, Face Out of Frame
+20260313_160521 | Face Out of Frame
+20260313_160525 | Multiple Persons Detected, Face Out of Frame
+20260313_160528 | Multiple Persons Detected, Face Out of Frame
+20260313_160531 | Multiple Persons Detected, Face Out of Frame
+20260313_160534 | Multiple Persons Detected, Face Out of Frame
+20260313_160537 | Multiple Persons Detected, Face Out of Frame
+20260313_160540 | Multiple Persons Detected, Face Out of Frame
+20260313_160543 | Multiple Persons Detected, Face Out of Frame
+20260313_160546 | Multiple Persons Detected, Face Out of Frame
+20260313_160549 | Face Out of Frame
+20260313_160552 | Multiple Persons Detected, Face Out of Frame
+20260313_160556 | Mobile Phone Detected, Multiple Persons Detected, Face Out of Frame
+20260313_160559 | Mobile Phone Detected, Multiple Persons Detected, Face Out of Frame
+20260313_160602 | Multiple Persons Detected, Face Out of Frame
+20260313_160605 | Face Out of Frame
+20260313_160608 | Face Out of Frame
+20260313_160611 | Multiple Persons Detected, Face Out of Frame
+20260313_160614 | Multiple Persons Detected, Face Out of Frame
+20260313_160617 | Multiple Persons Detected, Face Out of Frame
+20260313_160620 | Face Out of Frame
+20260313_160623 | Multiple Persons Detected, Face Out of Frame
+20260313_160627 | Multiple Persons Detected, Face Out of Frame
+20260313_160630 | Multiple Persons Detected, Face Out of Frame
+20260313_160633 | Multiple Persons Detected, Face Out of Frame
+20260313_160636 | Multiple Persons Detected, Face Out of Frame
+20260313_160639 | Multiple Persons Detected, Face Out of Frame
+20260313_160642 | Multiple Persons Detected, Face Out of Frame
+20260313_160645 | Multiple Persons Detected, Face Out of Frame
+20260313_160648 | Multiple Persons Detected, Face Out of Frame
+20260313_160651 | Multiple Persons Detected, Face Out of Frame
+20260313_160654 | Multiple Persons Detected, Head Turned Left
+20260313_160657 | Multiple Persons Detected, Head Turned Left
+20260313_160700 | Multiple Persons Detected, Head Turned Left
+20260313_160703 | Multiple Persons Detected, Head Turned Left, Head Looking Up
+20260313_160706 | Multiple Persons Detected, Face Out of Frame
+20260313_160710 | Multiple Persons Detected, Face Out of Frame
+Session ended: 2026-03-13 16:07:11.704922
+
+==================================================
+Session: 2026-03-14 12:19:05.797029
+==================================================
+20260314_121926 | Face Out of Frame
+20260314_121933 | Eyes Looking Right
+20260314_121936 | Eyes Looking Left
+20260314_121941 | Eyes Looking Right
+20260314_121953 | Eyes Looking Left
+20260314_121956 | Eyes Looking Left
+20260314_121959 | Head Looking Up
+20260314_122002 | Multiple Persons Detected, Eyes Looking Up, Talking Detected
+20260314_122005 | Multiple Persons Detected, Eyes Looking Up
+20260314_122008 | Multiple Persons Detected, Eyes Looking Left, Eyes Looking Up
+20260314_122011 | Multiple Persons Detected, Talking Detected
+20260314_122014 | Multiple Persons Detected
+20260314_122017 | Talking Detected
+20260314_122020 | Talking Detected
+20260314_122023 | Talking Detected
+20260314_122026 | Multiple Persons Detected, Head Looking Down
+20260314_122030 | Multiple Persons Detected, Talking Detected
+20260314_122033 | Head Turned Left, Talking Detected
+20260314_122036 | Eyes Looking Left, Talking Detected
+Session ended: 2026-03-14 12:20:38.164454
+
+==================================================
+Session: 2026-03-31 14:55:16.119459
+==================================================
+20260331_145533 | Face Out of Frame
+Session ended: 2026-03-31 14:55:35.964633
+
+==================================================
+Session: 2026-03-31 14:56:07.248965
+==================================================
+20260331_145619 | Talking Detected
+20260331_145622 | Multiple Persons Detected, Head Turned Right
+20260331_145625 | Multiple Persons Detected, Eyes Looking Right
+Session ended: 2026-03-31 14:56:28.144142
+
+==================================================
+Session: 2026-04-01 16:55:04.047574
+==================================================
+20260401_165524 | Multiple Persons Detected
+20260401_165527 | Multiple Persons Detected
+Session ended: 2026-04-01 16:55:31.339125
+
+==================================================
+Session: 2026-04-01 17:15:48.226847
+==================================================
+20260401_171606 | Head Turned Left, Talking Detected
+20260401_171609 | Multiple Persons Detected
+20260401_171612 | Multiple Persons Detected
+20260401_171615 | Multiple Persons Detected
+20260401_171618 | Multiple Persons Detected
+20260401_171621 | Multiple Persons Detected
+20260401_171624 | Multiple Persons Detected
+20260401_171627 | Mobile Phone Detected, Multiple Persons Detected
+20260401_171630 | Multiple Persons Detected, Head Looking Down
+20260401_171633 | Multiple Persons Detected, Head Looking Down
+20260401_171636 | Multiple Persons Detected, Talking Detected
+20260401_171639 | Mobile Phone Detected, Multiple Persons Detected
+20260401_171642 | Multiple Persons Detected
+20260401_171645 | Multiple Persons Detected
+20260401_171648 | Face Out of Frame
+20260401_171651 | Multiple Persons Detected, Head Turned Right, Talking Detected
+20260401_171654 | Multiple Persons Detected, Head Turned Right, Head Looking Up, Talking Detected
+20260401_171657 | Multiple Persons Detected, Talking Detected
+20260401_171700 | Head Looking Up
+20260401_171703 | Multiple Persons Detected, Eyes Looking Up, Talking Detected
+20260401_171706 | Mobile Phone Detected, Multiple Persons Detected, Face Out of Frame
+20260401_171709 | Multiple Persons Detected, Eyes Looking Left, Eyes Looking Up
+20260401_171712 | Eyes Looking Left, Eyes Looking Up, Talking Detected
+20260401_171715 | Multiple Persons Detected
+20260401_171718 | Multiple Persons Detected, Head Looking Up
+20260401_171721 | Multiple Persons Detected
+20260401_171724 | Multiple Persons Detected
+20260401_171728 | Multiple Persons Detected, Head Looking Up, Talking Detected
+20260401_171731 | Multiple Persons Detected
+20260401_171734 | Eyes Looking Right
+20260401_171737 | Multiple Persons Detected, Head Turned Left, Talking Detected
+20260401_171740 | Mobile Phone Detected, Multiple Persons Detected, Face Out of Frame
+20260401_171743 | Mobile Phone Detected, Multiple Persons Detected, Face Out of Frame
+20260401_171746 | Multiple Persons Detected, Head Turned Left
+Session ended: 2026-04-01 17:17:48.262527
+
+==================================================
+Session: 2026-04-18 10:53:15.526545
+==================================================
+Session ended: 2026-04-18 10:53:24.846086
+
+==================================================
+Session: 2026-04-18 10:56:49.739793
+==================================================
+Session ended: 2026-04-18 10:57:17.074806
+
+==================================================
+Session: 2026-04-18 10:57:28.721091
+==================================================
+Session ended: 2026-04-18 10:57:44.231859
+
+==================================================
+Session: 2026-04-18 11:00:17.032893
+==================================================
+
+==================================================
+Session: 2026-04-18 11:00:27.595399
+==================================================
+20260418_110044 | Multiple People
+20260418_110044 | Multiple People
+20260418_110047 | Multiple People
+20260418_110047 | Multiple People
+20260418_110050 | Multiple People
+20260418_110050 | Multiple People
+20260418_110053 | Multiple People
+20260418_110054 | Multiple People
+20260418_110057 | Multiple People
+20260418_110059 | Multiple People
+20260418_110100 | Multiple People
+20260418_110103 | Multiple People
+20260418_110104 | Multiple People
+20260418_110106 | Multiple People
+20260418_110107 | Multiple People
+20260418_110110 | Multiple People
+20260418_110111 | Multiple People, Eyes Left, Eyes Up
+20260418_110113 | Multiple People
+20260418_110115 | Multiple People, Eyes Left
+20260418_110116 | Multiple People
+Session ended: 2026-04-18 11:01:18.883993
+
+==================================================
+Session: 2026-04-18 11:03:27.598621
+==================================================
+20260418_110357 | Looking Down
+20260418_110401 | Multiple People, Looking Down
+20260418_110404 | Multiple People, Looking Down
+20260418_110408 | Multiple People
+20260418_110411 | Multiple People
+20260418_110414 | Multiple People
+20260418_110417 | Multiple People, Looking Down
+Session ended: 2026-04-18 11:04:21.171335
+
+==================================================
+Session: 2026-04-18 11:14:15.408519
+==================================================
+20260418_111443 | Eyes Left
+20260418_111446 | Multiple People
+20260418_111449 | Multiple People, Mouth Open
+20260418_111453 | Multiple People
+20260418_111456 | Multiple People
+20260418_111500 | Multiple People
+20260418_111503 | Multiple People, Mouth Open
+20260418_111506 | Multiple People
+20260418_111509 | Multiple People
+Session ended: 2026-04-18 11:15:12.978199
+
+==================================================
+Session: 2026-04-18 11:17:40.920599
+==================================================
+Session ended: 2026-04-18 11:17:57.201173
+
+==================================================
+Session: 2026-04-18 11:20:49.067894
+==================================================
+20260418_112117 | Multiple People
+20260418_112120 | Multiple People
+20260418_112123 | Multiple People, Eyes Right
+20260418_112127 | Multiple People
+20260418_112130 | Multiple People
+20260418_112133 | Multiple People
+20260418_112136 | Multiple People
+Session ended: 2026-04-18 11:21:40.005901
+
+==================================================
+Session: 2026-04-18 11:27:29.411790
+==================================================
+
+==================================================
+Session: 2026-04-18 11:28:59.839342
+==================================================
+
+==================================================
+Session: 2026-04-18 11:36:52.779086
+==================================================
+[INFO] Detection started
+
+==================================================
+Session: 2026-04-18 11:40:32.809978
+==================================================
+[INFO] Detection started
+20260418_114053 | Multiple People
+20260418_114056 | Multiple People
+20260418_114059 | Multiple People
+20260418_114102 | Multiple People
+20260418_114106 | Multiple People
+20260418_114109 | Multiple People
+20260418_114112 | Multiple People
+20260418_114115 | Multiple People
+20260418_114118 | Multiple People
+20260418_114121 | Multiple People, Head Turned Right
+20260418_114124 | Multiple People, Looking Down
+20260418_114127 | Multiple People, Looking Down
+20260418_114130 | Multiple People, Looking Down
+20260418_114134 | Multiple People, Eyes Left
+20260418_114137 | Multiple People, Eyes Left
+20260418_114140 | Multiple People
+20260418_114143 | Multiple People
+20260418_114147 | Multiple People
+20260418_114150 | Multiple People
+20260418_114153 | Multiple People
+20260418_114157 | Multiple People
+
+==================================================
+Session: 2026-04-18 11:46:11.939350
+==================================================
+[INFO] Detection started
+20260418_114628 | Multiple People
+20260418_114631 | Multiple People
+20260418_114635 | Multiple People
+20260418_114638 | Multiple People
+20260418_114641 | Multiple People
+Session ended: 2026-04-18 11:46:44.403376
+
+==================================================
+Session: 2026-04-18 11:46:47.207939
+==================================================
+[ERROR] Webcam not found at index 0
+
+==================================================
+Session: 2026-04-18 11:47:14.770560
+==================================================
+[INFO] Detection started
+20260418_114739 | Looking Down
+20260418_114742 | Multiple People, Looking Down
+20260418_114746 | Multiple People, Looking Down
+20260418_114749 | Multiple People
+20260418_114752 | Multiple People, Looking Down
+Session ended: 2026-04-18 11:47:55.230986
+
+==================================================
+Session: 2026-04-18 11:53:03.509342
+==================================================
+Session ended: 2026-04-18 11:53:11.920244
+
+==================================================
+Session: 2026-04-18 11:59:45.805990
+==================================================
+[INFO] Detection started
+20260418_120002 | Talking Detected
+20260418_120005 | Multiple Persons Detected
+20260418_120008 | Multiple Persons Detected, Talking Detected
+20260418_120011 | Multiple Persons Detected, Eyes Looking Right
+20260418_120014 | Multiple Persons Detected
+20260418_120017 | Multiple Persons Detected, Eyes Looking Right
+20260418_120021 | Multiple Persons Detected
+20260418_120024 | Multiple Persons Detected
+20260418_120027 | Multiple Persons Detected, Talking Detected
+20260418_120030 | Multiple Persons Detected, Talking Detected
+20260418_120033 | Multiple Persons Detected
+20260418_120036 | Multiple Persons Detected, Face Out of Frame
+20260418_120039 | Multiple Persons Detected, Face Out of Frame
+20260418_120042 | Multiple Persons Detected, Face Out of Frame
+20260418_120045 | Mobile Phone Detected, Face Out of Frame
+20260418_120048 | Multiple Persons Detected, Face Out of Frame
+Session ended: 2026-04-18 12:00:50.344302
+
+==================================================
+Session: 2026-04-18 12:05:37.592942
+==================================================
+[INFO] Detection started
+20260418_120550 | Head Looking Down
+20260418_120553 | Multiple Persons Detected
+20260418_120556 | Multiple Persons Detected
+20260418_120559 | Multiple Persons Detected, Eyes Looking Right
+20260418_120602 | Multiple Persons Detected
+20260418_120605 | Multiple Persons Detected
+20260418_120608 | Multiple Persons Detected
+20260418_120611 | Multiple Persons Detected
+20260418_120614 | Multiple Persons Detected, Head Looking Down
+20260418_120617 | Multiple Persons Detected
+20260418_120620 | Multiple Persons Detected
+Session ended: 2026-04-18 12:06:22.086598
+
+==================================================
+Session: 2026-04-18 12:09:57.981178
+==================================================
+[INFO] Detection started
+20260418_121011 | Multiple Persons Detected
+20260418_121014 | Multiple Persons Detected
+20260418_121017 | Multiple Persons Detected
+20260418_121020 | Multiple Persons Detected
+20260418_121024 | Multiple Persons Detected
+20260418_121027 | Multiple Persons Detected
+Session ended: 2026-04-18 12:10:29.565480
+
+==================================================
+Session: 2026-04-21 23:20:35.357371
+==================================================
+[INFO] Detection started
+20260421_232049 | Face Out of Frame
+20260421_232052 | Face Out of Frame
+20260421_232055 | Face Out of Frame
+20260421_232058 | Face Out of Frame
+20260421_232102 | Multiple Persons Detected, Face Out of Frame
+20260421_232105 | Face Out of Frame
+20260421_232108 | Face Out of Frame
+20260421_232111 | Multiple Persons Detected, Face Out of Frame
+20260421_232114 | Multiple Persons Detected, Face Out of Frame
+20260421_232117 | Multiple Persons Detected, Face Out of Frame
+20260421_232120 | Multiple Persons Detected, Face Out of Frame
+20260421_232123 | Face Out of Frame
+20260421_232126 | Face Out of Frame
+Session ended: 2026-04-21 23:21:27.562383
